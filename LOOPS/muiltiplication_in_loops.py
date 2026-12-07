@@ -1,12 +1,3 @@
-
-a= int(input("enter a number: "))
-
-for i in range (1,11):
-    print(f"{a} x {i} = {a*i}")
-
-
-
-enter = input("enter a number: ")
-
-for i in range (1,101):
-    print(enter)
+enter = int (input("Enter a number to see its multiplication table: "))
+for i in range(1,11):
+    print(f"{enter} X {i} = {enter * i}" )

@@ -6,3 +6,4 @@ while number > 0:
 
 print("Number of digits:", count)
 
+
